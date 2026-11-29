@@ -4,6 +4,7 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
 import rehypePrettyCode from "rehype-pretty-code";
 import { getPostBySlug, getPostSlugs } from "@/lib/mdx";
+import { ChapterPager } from "@/components/chapter-pager";
 import { AUTHOR, BASE_URL, SITE_NAME } from "@/lib/config";
 import type { Metadata } from "next";
 
@@ -84,20 +85,22 @@ export default async function PostPage({ params }: PostPageProps) {
           prose-code:before:content-none prose-code:after:content-none
           prose-pre:bg-muted prose-pre:border prose-pre:border-[color:var(--border)]"
       >
-        <MDXRemote
-          source={post.content}
-          options={{
-            mdxOptions: {
-              remarkPlugins: [remarkGfm],
-              rehypePlugins: [
-                [
-                  rehypePrettyCode,
-                  { theme: "github-dark", keepBackground: false },
+        <ChapterPager>
+          <MDXRemote
+            source={post.content}
+            options={{
+              mdxOptions: {
+                remarkPlugins: [remarkGfm],
+                rehypePlugins: [
+                  [
+                    rehypePrettyCode,
+                    { theme: "github-dark", keepBackground: false },
+                  ],
                 ],
-              ],
-            },
-          }}
-        />
+              },
+            }}
+          />
+        </ChapterPager>
       </article>
 
       <div className="mt-12 border-t border-border pt-8">
