@@ -5,6 +5,7 @@ import remarkGfm from "remark-gfm";
 import rehypePrettyCode from "rehype-pretty-code";
 import { getPostBySlug, getPostSlugs } from "@/lib/mdx";
 import { ChapterPager } from "@/components/chapter-pager";
+import { PageViews } from "@/components/busuanzi";
 import { AUTHOR, BASE_URL, SITE_NAME } from "@/lib/config";
 import type { Metadata } from "next";
 
@@ -65,13 +66,16 @@ export default async function PostPage({ params }: PostPageProps) {
         <h1 className="mb-3 text-3xl font-semibold leading-tight md:text-4xl">
           {post.title}
         </h1>
-        <time className="text-sm text-muted-foreground">
-          {new Date(post.date).toLocaleDateString("zh-CN", {
-            year: "numeric",
-            month: "long",
-            day: "numeric",
-          })}
-        </time>
+        <div className="flex gap-3 text-sm text-muted-foreground">
+          <time>
+            {new Date(post.date).toLocaleDateString("zh-CN", {
+              year: "numeric",
+              month: "long",
+              day: "numeric",
+            })}
+          </time>
+          <PageViews />
+        </div>
       </header>
 
       <article

@@ -3,6 +3,7 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
+import { BusuanziLoader } from "@/components/busuanzi";
 import { AUTHOR, BASE_URL, SITE_DESCRIPTION, SITE_NAME } from "@/lib/config";
 
 const sans = Inter({
@@ -56,6 +57,7 @@ export default function RootLayout({
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
+          <BusuanziLoader />
         </div>
       </body>
     </html>
