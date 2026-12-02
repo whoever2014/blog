@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getAllPosts } from "@/lib/mdx";
-import { GAME_RANK_URL, GAME_URL } from "@/lib/config";
+import { GAME_RANK_URL, GAME_URL, SITE_NAME } from "@/lib/config";
 import type { PostMeta } from "@/types";
 
 // 首页按系列分栏：系列名取自标题里“系列 - 篇名”的前半段，其余归到“其他”
@@ -75,6 +75,28 @@ function Section({
   );
 }
 
+// 首页封面：纯 CSS，不依赖图片，国内外加载都快
+function Cover() {
+  return (
+    <section className="cover relative flex min-h-[62vh] items-start overflow-hidden border-b border-border md:items-end">
+      <div className="relative mx-auto w-full max-w-2xl px-6 pb-14 pt-12 md:pt-24">
+        <p className="mb-4 text-sm tracking-[0.3em] text-muted-foreground">
+          短租人生 · 白描万物 · 魔塔
+        </p>
+        <h1 className="text-5xl font-semibold leading-none tracking-tight md:text-7xl">
+          {SITE_NAME}
+        </h1>
+        <a
+          href="#content"
+          className="mt-10 inline-block text-sm text-muted-foreground no-underline hover:text-foreground"
+        >
+          往下读 ↓
+        </a>
+      </div>
+    </section>
+  );
+}
+
 export default function Home() {
   const posts = getAllPosts();
   const seriesNames: string[] = SERIES.map((s) => s.name);
@@ -83,7 +105,9 @@ export default function Home() {
   );
 
   return (
-    <div className="mx-auto max-w-2xl space-y-16 px-6 py-16">
+    <>
+    <Cover />
+    <div id="content" className="mx-auto max-w-2xl scroll-mt-4 space-y-16 px-6 py-16">
       {SERIES.map(({ name, note }) => {
         const list = posts.filter((p) => splitTitle(p.title).series === name);
         if (list.length === 0) return null;
@@ -120,5 +144,6 @@ export default function Home() {
         </Section>
       )}
     </div>
+    </>
   );
 }

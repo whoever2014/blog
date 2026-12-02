@@ -45,6 +45,18 @@
   }
 }
 
+/* 首页封面：黄昏、远山、崖边的旅人背影（public/cover.svg，原创矢量图） */
+.cover {
+  background: var(--background) url("/cover.svg") 72% 70% / cover no-repeat;
+}
+
+.cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, oklch(0.15 0.005 270 / 0.15), transparent 40%);
+}
+
 ::selection {
   background: oklch(0.5 0.1 230 / 0.4);
   color: var(--foreground);
