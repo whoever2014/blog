@@ -64,6 +64,19 @@
   );
 }
 
+/* 机器刷的评论，正文开头带一个“AI生成”标签（服务器上手动加的） */
+.wl-ai-tag {
+  display: inline-block;
+  margin-right: 0.4em;
+  padding: 0 0.5em;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.75em;
+  line-height: 1.6;
+  color: var(--muted-foreground);
+  vertical-align: 0.1em;
+}
+
 /* 评论区底部的 "Powered by Waline" 不显示 */
 .wl-power {
   display: none;

@@ -34,6 +34,10 @@ export function ChapterPager({ children }: { children: ReactNode }) {
       }
       el.style.display = chapter === current ? "" : "none";
     }
+    // 告诉评论区现在是第几章，每章一个评论区
+    window.dispatchEvent(
+      new CustomEvent("chapterchange", { detail: { index: current } }),
+    );
   }, [current, titles]);
 
   function goTo(index: number) {

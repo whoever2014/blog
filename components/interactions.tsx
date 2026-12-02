@@ -81,8 +81,24 @@ export function Reactions({ slug }: { slug: string }) {
   );
 }
 
+// 分章的文章每章一个评论区：第一章沿用整篇的地址（老评论都在这里），后面的章节各用一个地址
+function chapterPath(slug: string, chapter: number) {
+  return chapter > 0
+    ? `${walinePath(slug)}chapter-${chapter + 1}/`
+    : walinePath(slug);
+}
+
 export function Comments({ slug }: { slug: string }) {
   const el = useRef<HTMLDivElement>(null);
+  const [chapter, setChapter] = useState(0);
+
+  // 分章器在拿到章节标题后（晚于这里挂上监听）才广播当前章节
+  useEffect(() => {
+    const onChange = (e: Event) =>
+      setChapter((e as CustomEvent<{ index: number }>).detail.index);
+    window.addEventListener("chapterchange", onChange);
+    return () => window.removeEventListener("chapterchange", onChange);
+  }, [slug]);
 
   useEffect(() => {
     let waline: WalineInstance | null = null;
@@ -90,7 +106,7 @@ export function Comments({ slug }: { slug: string }) {
       waline = init({
         el: el.current,
         serverURL: COMMENT_URL,
-        path: walinePath(slug),
+        path: chapterPath(slug, chapter),
         lang: "zh-CN",
         dark: "html.dark",
         meta: ["nick", "mail"],
@@ -106,7 +122,7 @@ export function Comments({ slug }: { slug: string }) {
       });
     }
     return () => waline?.destroy();
-  }, [slug]);
+  }, [slug, chapter]);
 
   return <div ref={el} />;
 }
