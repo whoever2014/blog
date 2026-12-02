@@ -80,18 +80,9 @@ function Cover() {
   return (
     <section className="cover relative flex min-h-[62vh] items-start overflow-hidden border-b border-border md:items-end">
       <div className="relative mx-auto w-full max-w-2xl px-6 pb-14 pt-12 md:pt-24">
-        <p className="mb-4 text-sm tracking-[0.3em] text-muted-foreground">
-          短租人生 · 白描万物 · 魔塔
-        </p>
         <h1 className="text-5xl font-semibold leading-none tracking-tight md:text-7xl">
           {SITE_NAME}
         </h1>
-        <a
-          href="#content"
-          className="mt-10 inline-block text-sm text-muted-foreground no-underline hover:text-foreground"
-        >
-          往下读 ↓
-        </a>
       </div>
     </section>
   );
