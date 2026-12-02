@@ -45,16 +45,23 @@
   }
 }
 
-/* 首页封面：黄昏、远山、崖边的旅人背影（public/cover.svg，原创矢量图） */
+/* 首页封面：黄昏、山崖上的背影（public/cover.webp）。人物在右侧，手机上也保留 */
 .cover {
-  background: var(--background) url("/cover.svg") 72% 70% / cover no-repeat;
+  background: var(--background) url("/cover.webp") 78% center / cover no-repeat;
 }
 
+/* 上下压暗：标题看得清，底部接到页面背景 */
 .cover::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, oklch(0.15 0.005 270 / 0.15), transparent 40%);
+  background: linear-gradient(
+    to bottom,
+    oklch(0.15 0.005 270 / 0.35),
+    transparent 30%,
+    transparent 60%,
+    var(--background)
+  );
 }
 
 /* 评论区底部的 "Powered by Waline" 不显示 */
