@@ -88,9 +88,12 @@ function chapterPath(slug: string, chapter: number) {
     : walinePath(slug);
 }
 
+// 评论分两块：人写的在上面，可以留言；AI 生成的放在同一地址下的 ai/ 里，只读
 export function Comments({ slug }: { slug: string }) {
-  const el = useRef<HTMLDivElement>(null);
   const [chapter, setChapter] = useState(0);
+  const [aiCount, setAiCount] = useState(0);
+  const path = chapterPath(slug, chapter);
+  const aiPath = `${path}ai/`;
 
   // 分章器在拿到章节标题后（晚于这里挂上监听）才广播当前章节
   useEffect(() => {
@@ -100,13 +103,39 @@ export function Comments({ slug }: { slug: string }) {
     return () => window.removeEventListener("chapterchange", onChange);
   }, [slug]);
 
+  // AI 区没有评论就整块不显示
+  useEffect(() => {
+    fetch(
+      `${COMMENT_URL}/api/comment?type=count&url=${encodeURIComponent(aiPath)}`,
+    )
+      .then((r) => r.json())
+      .then((d) => setAiCount(d?.data?.[0] ?? 0))
+      .catch(() => setAiCount(0));
+  }, [aiPath]);
+
+  return (
+    <div className="space-y-12">
+      <WalineBox path={path} />
+      {aiCount > 0 && (
+        <div className="ai-comments">
+          <h3 className="mb-4 text-lg font-semibold">AI 评论</h3>
+          <WalineBox path={aiPath} />
+        </div>
+      )}
+    </div>
+  );
+}
+
+function WalineBox({ path }: { path: string }) {
+  const el = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
     let waline: WalineInstance | null = null;
     if (el.current) {
       waline = init({
         el: el.current,
         serverURL: COMMENT_URL,
-        path: chapterPath(slug, chapter),
+        path,
         lang: "zh-CN",
         dark: "html.dark",
         meta: ["nick", "mail"],
@@ -122,7 +151,7 @@ export function Comments({ slug }: { slug: string }) {
       });
     }
     return () => waline?.destroy();
-  }, [slug, chapter]);
+  }, [path]);
 
   return <div ref={el} />;
 }

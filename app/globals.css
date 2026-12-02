@@ -77,6 +77,12 @@
   vertical-align: 0.1em;
 }
 
+/* AI 评论区只读：不显示输入框，也不能回复 */
+.ai-comments .wl-panel,
+.ai-comments .wl-reply {
+  display: none;
+}
+
 /* 评论区底部的 "Powered by Waline" 不显示 */
 .wl-power {
   display: none;
