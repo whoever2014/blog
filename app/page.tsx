@@ -7,7 +7,7 @@ export default function Home() {
     <>
       <Cover />
       <div className="mx-auto max-w-2xl space-y-5 px-6 py-16 text-lg leading-relaxed text-foreground/90">
-        <p>你好，我叫Link。</p>
+        <p>你好，我叫Qilin。</p>
         <p>
           在这里你可以找到一些<Link href="/fiction/">我写的东西</Link>。
         </p>
