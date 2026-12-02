@@ -57,6 +57,11 @@
   background: linear-gradient(to bottom, oklch(0.15 0.005 270 / 0.15), transparent 40%);
 }
 
+/* 评论区底部的 "Powered by Waline" 不显示 */
+.wl-power {
+  display: none;
+}
+
 ::selection {
   background: oklch(0.5 0.1 230 / 0.4);
   color: var(--foreground);
