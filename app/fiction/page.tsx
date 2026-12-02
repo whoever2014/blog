@@ -2,7 +2,7 @@ import { getAllPosts } from "@/lib/mdx";
 import { PostList, Section, splitTitle } from "@/components/sections";
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "小说" };
+export const metadata: Metadata = { title: "文章" };
 
 // 按系列分栏，其余归到“其他”
 const SERIES = [
