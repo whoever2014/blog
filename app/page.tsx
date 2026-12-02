@@ -5,8 +5,8 @@ import type { PostMeta } from "@/types";
 
 // 首页按系列分栏：系列名取自标题里“系列 - 篇名”的前半段，其余归到“其他”
 const SERIES = [
-  { name: "短租人生", note: "小说" },
-  { name: "白描万物", note: "随笔" },
+  { name: "短租人生", note: "小说", id: "fiction" },
+  { name: "白描万物", note: "随笔", id: "essays" },
 ] as const;
 
 function splitTitle(title: string) {
@@ -52,16 +52,18 @@ function PostList({ posts }: { posts: PostMeta[] }) {
 }
 
 function Section({
+  id,
   title,
   note,
   children,
 }: {
+  id?: string;
   title: string;
   note?: string;
   children: React.ReactNode;
 }) {
   return (
-    <section>
+    <section id={id} className="scroll-mt-6">
       <h2 className="mb-6 flex items-baseline gap-3 border-b border-border pb-3 text-2xl font-semibold">
         {title}
         {note && (
@@ -99,17 +101,17 @@ export default function Home() {
     <>
     <Cover />
     <div id="content" className="mx-auto max-w-2xl scroll-mt-4 space-y-16 px-6 py-16">
-      {SERIES.map(({ name, note }) => {
+      {SERIES.map(({ name, note, id }) => {
         const list = posts.filter((p) => splitTitle(p.title).series === name);
         if (list.length === 0) return null;
         return (
-          <Section key={name} title={name} note={note}>
+          <Section key={name} id={id} title={name} note={note}>
             <PostList posts={list} />
           </Section>
         );
       })}
 
-      <Section title="游戏">
+      <Section id="games" title="游戏">
         <article>
           <h3 className="mb-1 text-xl font-semibold leading-snug">
             <a
