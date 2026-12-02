@@ -1,11 +1,10 @@
 import Link from "next/link";
 import { SITE_NAME } from "@/lib/config";
 
-// 小说、游戏跳到首页对应的分栏
 const NAV = [
   { href: "/", label: "首页" },
-  { href: "/#fiction", label: "小说" },
-  { href: "/#games", label: "游戏" },
+  { href: "/fiction/", label: "小说" },
+  { href: "/play/", label: "游戏" },
 ];
 
 export function Navbar() {
