@@ -20,8 +20,6 @@ export function Navbar() {
           </Link>
           <a
             href={GAME_URL}
-            target="_blank"
-            rel="noopener noreferrer"
             className="text-muted-foreground no-underline hover:text-foreground hover:no-underline"
           >
             魔塔

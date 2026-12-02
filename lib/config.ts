@@ -4,8 +4,13 @@
 export const BASE_URL =
   process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000";
 
-// 魔塔游戏：同一个 GitHub Pages 域名下的另一个仓库（magic_tower），由博客网址推出
-export const GAME_URL = new URL("/magic_tower/", BASE_URL).toString();
+// 自己的服务器（zlink.blog）：魔塔、点赞催更接口、评论、访问统计
+export const API_URL = "https://zlink.blog";
+export const GAME_URL = "https://zlink.blog/games/mota/";
+export const GAME_RANK_URL = "https://zlink.blog/games/rank.html";
+export const COMMENT_URL = "https://comment.zlink.blog";
+export const UMAMI_SCRIPT = "https://stats.zlink.blog/script.js";
+export const UMAMI_WEBSITE_ID = "01ccb94b-f094-490b-89af-20825c3c5b68";
 
 export const SITE_NAME = "Link's Blog";
 export const SITE_DESCRIPTION = "Link 的个人博客";

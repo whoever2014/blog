@@ -3,8 +3,14 @@ import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
-import { BusuanziLoader } from "@/components/busuanzi";
-import { AUTHOR, BASE_URL, SITE_DESCRIPTION, SITE_NAME } from "@/lib/config";
+import {
+  AUTHOR,
+  BASE_URL,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  UMAMI_SCRIPT,
+  UMAMI_WEBSITE_ID,
+} from "@/lib/config";
 
 const sans = Inter({
   variable: "--font-inter",
@@ -57,8 +63,14 @@ export default function RootLayout({
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
-          <BusuanziLoader />
         </div>
+        {/* 站长自己看的访问统计（Umami，自建），只统计 zlink.blog */}
+        <script
+          defer
+          src={UMAMI_SCRIPT}
+          data-website-id={UMAMI_WEBSITE_ID}
+          data-domains="zlink.blog"
+        />
       </body>
     </html>
   );

@@ -1,5 +1,7 @@
 name: Deploy to GitHub Pages
 
+# 博客已搬到自己的服务器 zlink.blog（部署见 zlink-server/deploy.sh）。
+# 旧的 GitHub Pages 地址只保留跳转：任何路径都转到 zlink.blog 上的同一篇。
 on:
   push:
     branches: [main]
@@ -18,29 +20,27 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-          cache: "npm"
-
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v4
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Build with Next.js
-        run: npm run build
+      - name: Build redirect pages
         env:
-          GITHUB_PAGES: "true"
-          # 由 GitHub Pages 自动推导，源码中不出现任何用户名 / 仓库名
-          NEXT_PUBLIC_BASE_URL: ${{ steps.pages.outputs.base_url }}
-          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          mkdir -p out
+          cat > out/index.html <<EOF
+          <!doctype html>
+          <meta charset="utf-8">
+          <title>已搬家到 zlink.blog</title>
+          <link rel="canonical" href="https://zlink.blog/">
+          <script>
+            var p = location.pathname.slice("${BASE_PATH}".length) || "/";
+            location.replace("https://zlink.blog" + p + location.search + location.hash);
+          </script>
+          <p>博客已搬家到 <a href="https://zlink.blog/">zlink.blog</a>。</p>
+          EOF
+          cp out/index.html out/404.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

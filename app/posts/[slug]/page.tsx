@@ -5,7 +5,7 @@ import remarkGfm from "remark-gfm";
 import rehypePrettyCode from "rehype-pretty-code";
 import { getPostBySlug, getPostSlugs } from "@/lib/mdx";
 import { ChapterPager } from "@/components/chapter-pager";
-import { PageViews } from "@/components/busuanzi";
+import { Comments, PageViews, Reactions } from "@/components/interactions";
 import { AUTHOR, BASE_URL, SITE_NAME } from "@/lib/config";
 import type { Metadata } from "next";
 
@@ -74,7 +74,7 @@ export default async function PostPage({ params }: PostPageProps) {
               day: "numeric",
             })}
           </time>
-          <PageViews />
+          <PageViews slug={slug} />
         </div>
       </header>
 
@@ -106,6 +106,14 @@ export default async function PostPage({ params }: PostPageProps) {
           />
         </ChapterPager>
       </article>
+
+      <section className="mt-12 border-t border-border pt-8">
+        <Reactions slug={slug} />
+      </section>
+
+      <section className="mt-10">
+        <Comments slug={slug} />
+      </section>
 
       <div className="mt-12 border-t border-border pt-8">
         <Link
