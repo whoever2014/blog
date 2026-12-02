@@ -15,7 +15,7 @@ export default function PlayPage() {
               href={GAME_URL}
               className="text-foreground no-underline hover:underline"
             >
-              新新魔塔
+              魔塔
             </a>
           </h3>
           <p className="mt-2 text-foreground/85">
