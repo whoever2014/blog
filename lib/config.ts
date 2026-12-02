@@ -12,6 +12,6 @@ export const COMMENT_URL = "https://comment.zlink.blog";
 export const UMAMI_SCRIPT = "https://stats.zlink.blog/script.js";
 export const UMAMI_WEBSITE_ID = "01ccb94b-f094-490b-89af-20825c3c5b68";
 
-export const SITE_NAME = "zLink's Blog";
+export const SITE_NAME = "Qilin's Blog";
 export const SITE_DESCRIPTION = "Link 的个人博客";
 export const AUTHOR = "Link";
