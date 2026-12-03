@@ -59,6 +59,6 @@ export const PLACES: Place[] = [
     lat: 37.39,
     lon: -122.03,
     region: "北美",
-    story: "Qilin于2024年来到硅谷，成为一名芯片设计工程师。现在还在。",
+    story: "Qilin于2024年来到硅谷，成为一名芯片设计工程师。他现在还在那里挣钱，“Dr.”和“Ir.”一般都不加。",
   },
 ];
