@@ -3,6 +3,7 @@ import { SITE_NAME } from "@/lib/config";
 
 const NAV = [
   { href: "/", label: "首页" },
+  { href: "/about/", label: "自我介绍" },
   { href: "/fiction/", label: "文章" },
   { href: "/play/", label: "游戏" },
 ];

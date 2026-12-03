@@ -1,0 +1,45 @@
+// 自我介绍页的地图数据，数组顺序就是键盘左右切换的顺序
+// country 要和 world-atlas 里的英文国名一致（如 "China"、"United States of America"、"Belgium"）
+// region 显示在点开地点后的对话框里
+
+export type Place = {
+  name: string;
+  country: string;
+  lat: number;
+  lon: number;
+  region: string;
+  note?: string;
+  label?: "top" | "bottom"; // 地名放在点的上方还是下方，默认下方，和旁边的地名挤了就换
+  story?: string; // 点开后在地图下面一个字一个字打出来，\n 换行
+};
+
+export const REGIONS = ["中国", "北美", "欧洲", "其他"];
+
+export const PLACES: Place[] = [
+  {
+    name: "济南",
+    country: "China",
+    lat: 36.65,
+    lon: 117.12,
+    region: "中国",
+    story:
+      "Qilin于1996年出生于山东济南。他有幸未生过大病，学习成绩还不错，顺利完成小学、初中、高中学业。因兴趣开始学习化学竞赛，参加了第27届CChO并获得金牌，以一个很有面子的方式完成了18岁前的人生。",
+  },
+  { name: "北京", country: "China", lat: 39.9, lon: 116.4, region: "中国" },
+  { name: "Leuven", country: "Belgium", lat: 50.88, lon: 4.7, region: "欧洲" },
+  {
+    name: "Durham",
+    country: "United States of America",
+    lat: 35.99,
+    lon: -78.9,
+    region: "北美",
+    label: "top",
+  },
+  {
+    name: "Silicon Valley",
+    country: "United States of America",
+    lat: 37.39,
+    lon: -122.03,
+    region: "北美",
+  },
+];
