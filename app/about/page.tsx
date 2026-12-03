@@ -13,14 +13,14 @@ export const metadata: Metadata = { title: "自我介绍" };
 type Country = Feature<Geometry, { name: string }>;
 
 // 像素地图：经纬度每 STEP 度一格，格子中心落在陆地上就算陆地
-const STEP = 2.5;
+const STEP = 1.25; // 和小人的像素一样大
 const TOP = 84;
 const BOTTOM = -60; // 不画南极洲
 const COLS = 360 / STEP;
 const ROWS = (TOP - BOTTOM) / STEP;
 // 两个地点至少隔几格，太近就推开（济南和北京）。手机上点击区域大，隔得更开
-const MIN_GAP = 3;
-const MIN_GAP_MOBILE = 4.5;
+const MIN_GAP = 6;
+const MIN_GAP_MOBILE = 9;
 
 function getCountries(): Country[] {
   const file = path.join(

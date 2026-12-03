@@ -83,11 +83,9 @@ function buildLand(rows: string[]) {
 function Hero({ flip, moving }: { flip: boolean; moving: boolean }) {
   return (
     <svg
-      width={14}
-      height={18}
       viewBox="0 0 7 9"
       shapeRendering="crispEdges"
-      className={moving ? "tm-hop" : undefined}
+      className={`block h-auto w-full ${moving ? "tm-hop" : ""}`}
       style={{ transform: flip ? "scaleX(-1)" : undefined }}
       aria-hidden
     >
@@ -371,6 +369,8 @@ export function TravelMap({ rows, places }: Props) {
               className="pointer-events-none absolute -translate-y-full"
               style={{
                 ...pct(heroPos),
+                // 小人一个像素 = 地图一格，跟着地图一起缩放
+                width: `${(7 / cols) * 100}%`,
                 marginLeft: 6,
                 marginTop: 6,
                 filter: `drop-shadow(1px 0 0 ${OUTLINE}) drop-shadow(-1px 0 0 ${OUTLINE}) drop-shadow(0 1px 0 ${OUTLINE}) drop-shadow(0 -1px 0 ${OUTLINE})`,
