@@ -53,6 +53,12 @@ const HERO = [
   ".oLLo..oLLo.",
   ".oSSo..oSSo.",
 ];
+// 第二帧：右脚抬起来，两帧交替就是走路
+const HERO_STEP = [
+  ...HERO.slice(0, 14),
+  ".oLLo..oSSo.",
+  ".oSSo...oo..",
+];
 const HERO_W = HERO[0].length;
 const HERO_H = HERO.length;
 const HERO_COLORS: Record<string, string> = {
@@ -98,16 +104,10 @@ function buildLand(rows: string[]) {
   return paths;
 }
 
-function Hero({ flip, moving }: { flip: boolean; moving: boolean }) {
+function Frame({ rows, className }: { rows: string[]; className: string }) {
   return (
-    <svg
-      viewBox={`0 0 ${HERO_W} ${HERO_H}`}
-      shapeRendering="crispEdges"
-      className={`block h-auto w-full ${moving ? "tm-hop" : ""}`}
-      style={{ transform: flip ? "scaleX(-1)" : undefined }}
-      aria-hidden
-    >
-      {HERO.flatMap((line, y) =>
+    <g className={className}>
+      {rows.flatMap((line, y) =>
         [...line].map((ch, x) =>
           ch === "." ? null : (
             <rect
@@ -121,6 +121,22 @@ function Hero({ flip, moving }: { flip: boolean; moving: boolean }) {
           )
         )
       )}
+    </g>
+  );
+}
+
+// 两帧交替：走路时快，站着时慢（tm-f1 / tm-f2 的动画见下面的 <style>）
+function Hero({ flip, moving }: { flip: boolean; moving: boolean }) {
+  return (
+    <svg
+      viewBox={`0 0 ${HERO_W} ${HERO_H}`}
+      shapeRendering="crispEdges"
+      className={`block h-auto w-full ${moving ? "tm-hop tm-walk" : ""}`}
+      style={{ transform: flip ? "scaleX(-1)" : undefined }}
+      aria-hidden
+    >
+      <Frame rows={HERO} className="tm-f1" />
+      <Frame rows={HERO_STEP} className="tm-f2" />
     </svg>
   );
 }
@@ -291,8 +307,15 @@ export function TravelMap({ rows, places }: Props) {
         @keyframes tm-hop { 0%,100% { translate: 0 0 } 50% { translate: 0 -3px } }
         .tm-cursor { animation: tm-blink 1s steps(1) infinite; }
         @keyframes tm-blink { 50% { opacity: 0 } }
+        /* 小人两帧轮流显示；走路时切得快 */
+        .tm-f1 { animation: tm-frame1 1.2s steps(1) infinite; }
+        .tm-f2 { animation: tm-frame2 1.2s steps(1) infinite; }
+        @keyframes tm-frame1 { 0% { opacity: 1 } 50% { opacity: 0 } }
+        @keyframes tm-frame2 { 0% { opacity: 0 } 50% { opacity: 1 } }
+        .tm-walk .tm-f1, .tm-walk .tm-f2 { animation-duration: 0.3s; }
         @media (prefers-reduced-motion: reduce) {
-          .tm-marker .tm-box, .tm-hop, .tm-cursor { animation: none !important; }
+          .tm-marker .tm-box, .tm-hop, .tm-cursor, .tm-f1 { animation: none !important; }
+          .tm-f2 { display: none; }
         }
         /* 淡出到页面背景：手机左右是滚动边，只淡上下；桌面四周都淡 */
         .tm-mask {
