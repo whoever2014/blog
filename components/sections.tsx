@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { SITE_NAME } from "@/lib/config";
 import type { PostMeta } from "@/types";
 
 // 标题里“系列 - 篇名”拆成两段，没有系列的归到“其他”
@@ -71,15 +70,12 @@ export function Section({
   );
 }
 
-// 首页封面：背景图在 public/cover.svg，样式见 globals.css 的 .cover
+// 首页封面：只有背景图（public/cover.webp），样式见 globals.css 的 .cover
 export function Cover() {
   return (
-    <section className="cover relative flex min-h-[62vh] items-start overflow-hidden border-b border-border md:items-end">
-      <div className="relative mx-auto w-full max-w-2xl px-6 pb-14 pt-12 md:pt-24">
-        <h1 className="text-5xl font-semibold leading-none tracking-tight md:text-7xl">
-          {SITE_NAME}
-        </h1>
-      </div>
-    </section>
+    <section
+      className="cover relative min-h-[62vh] overflow-hidden border-b border-border"
+      aria-hidden="true"
+    />
   );
 }
