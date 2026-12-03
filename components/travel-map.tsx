@@ -34,23 +34,41 @@ const OUTLINE = "#1d2433";
 const OUTLINE_TEXT = `-1px -1px 0 ${OUTLINE}, 1px -1px 0 ${OUTLINE}, -1px 1px 0 ${OUTLINE}, 1px 1px 0 ${OUTLINE}`;
 
 // 小人：每个字符一个像素
+// 原创小人，GBA 掌机那种画法：深色描边，每块颜色分亮暗。一个字符一个像素
 const HERO = [
-  "..hhh..",
-  ".hhhhh.",
-  "..sss..",
-  "..ses..",
-  ".bbbbb.",
-  "s.bbb.s",
-  "..bbb..",
-  "..l.l..",
-  "..l.l..",
+  "...oooooo...",
+  "..oGGwwGGo..",
+  ".oGGGGGGGGo.",
+  ".ogggggggggo",
+  ".oHHHHHHHHo.",
+  ".oHssssssHo.",
+  ".ossossosso.",
+  ".okssssssko.",
+  "..ooWWWWoo..",
+  ".oBBWWWWBBo.",
+  "osBBBBBBBBso",
+  "oPbBBBBBBbPo",
+  ".obbbbbbbbo.",
+  ".oLLLooLLLo.",
+  ".oLLo..oLLo.",
+  ".oSSo..oSSo.",
 ];
+const HERO_W = HERO[0].length;
+const HERO_H = HERO.length;
 const HERO_COLORS: Record<string, string> = {
-  h: "#d9573f",
-  s: "#f2c79a",
-  e: "#222",
-  b: "#3a6ea5",
-  l: "#333",
+  o: "#1b1b24", // 描边、眼睛
+  G: "#3f9b4a", // 帽子
+  g: "#2c6e36", // 帽檐
+  w: "#7cc66f", // 帽子高光
+  H: "#5a3a24", // 头发
+  s: "#f6c79b", // 皮肤
+  k: "#d79a6e", // 皮肤暗部
+  W: "#f4f4f4", // 白领
+  B: "#3a6ec4", // 外套
+  b: "#284c8c", // 外套暗部
+  P: "#a0683c", // 背包带
+  L: "#2e3346", // 裤子
+  S: "#7a4a2a", // 鞋
 };
 
 function hash(x: number, y: number) {
@@ -83,7 +101,7 @@ function buildLand(rows: string[]) {
 function Hero({ flip, moving }: { flip: boolean; moving: boolean }) {
   return (
     <svg
-      viewBox="0 0 7 9"
+      viewBox={`0 0 ${HERO_W} ${HERO_H}`}
       shapeRendering="crispEdges"
       className={`block h-auto w-full ${moving ? "tm-hop" : ""}`}
       style={{ transform: flip ? "scaleX(-1)" : undefined }}
@@ -370,7 +388,7 @@ export function TravelMap({ rows, places }: Props) {
               style={{
                 ...pct(heroPos),
                 // 小人一个像素 = 地图一格，跟着地图一起缩放
-                width: `${(7 / cols) * 100}%`,
+                width: `${(HERO_W / cols) * 100}%`,
                 marginLeft: 6,
                 marginTop: 6,
                 filter: `drop-shadow(1px 0 0 ${OUTLINE}) drop-shadow(-1px 0 0 ${OUTLINE}) drop-shadow(0 1px 0 ${OUTLINE}) drop-shadow(0 -1px 0 ${OUTLINE})`,
