@@ -8,6 +8,7 @@ export const metadata: Metadata = { title: "文章" };
 const SERIES = [
   { name: "短租人生", note: "小说" },
   { name: "白描万物", note: "随笔" },
+  { name: "歪理邪说", note: "杂文" },
 ] as const;
 
 export default function FictionPage() {

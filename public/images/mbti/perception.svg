@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640">
+<defs><marker id="aS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e3b25c"/></marker><marker id="aN" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a48be6"/></marker></defs>
+<rect width="760" height="640" rx="14" fill="#1d1e24"/>
+<text x="280.0" y="40" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="17" fill="#e3b25c" text-anchor="middle" font-weight="bold">S 实感：高保真 ADC</text>
+<text x="280.0" y="64" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#9b9ca8" text-anchor="middle" font-weight="normal">尽可能多地感知细节</text>
+<text x="595.0" y="40" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="17" fill="#a48be6" text-anchor="middle" font-weight="bold">N 直觉：低精度 ADC + 编码器</text>
+<text x="595.0" y="64" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#9b9ca8" text-anchor="middle" font-weight="normal">压缩细节，提取特征，看结构</text>
+<text x="64" y="197.0" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="17" fill="#e8e8ec" text-anchor="middle" font-weight="bold">e 外倾</text>
+<text x="64" y="221.0" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#9b9ca8" text-anchor="middle" font-weight="normal">往外</text>
+<text x="64" y="239.0" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#9b9ca8" text-anchor="middle" font-weight="normal">直接用出去</text>
+<text x="64" y="457.0" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="17" fill="#e8e8ec" text-anchor="middle" font-weight="bold">i 内倾</text>
+<text x="64" y="481.0" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#9b9ca8" text-anchor="middle" font-weight="normal">往里</text>
+<text x="64" y="499.0" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#9b9ca8" text-anchor="middle" font-weight="normal">先对照内部</text>
+<rect x="130" y="96" width="300" height="230" rx="10" fill="#25262d" stroke="#3a3b44"/>
+<rect x="130" y="96" width="5" height="230" rx="2" fill="#e3b25c"/>
+<text x="152" y="128" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="22" fill="#e3b25c" text-anchor="start" font-weight="bold">Se</text>
+<text x="192" y="127" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" fill="#9b9ca8" text-anchor="start" font-weight="normal">外倾实感</text>
+<path d="M152.0,206.0 L154.0,203.5 L156.0,201.1 L158.0,198.7 L160.0,196.6 L162.0,194.7 L164.0,193.1 L166.0,191.7 L168.0,190.8 L170.0,190.2 L172.0,190.0 L174.0,190.2 L176.0,190.8 L178.0,191.7 L180.0,193.1 L182.0,194.7 L184.0,196.6 L186.0,198.7 L188.0,201.1 L190.0,203.5 L192.0,206.0 L194.0,208.5 L196.0,210.9 L198.0,213.3 L200.0,215.4 L202.0,217.3 L204.0,218.9 L206.0,220.3 L208.0,221.2 L210.0,221.8 L212.0,222.0 L214.0,221.8 L216.0,221.2 L218.0,220.3 L220.0,218.9 L222.0,217.3 L224.0,215.4 L226.0,213.3 L228.0,210.9 L230.0,208.5 L232.0,206.0 L234.0,203.5 L236.0,201.1 L238.0,198.7 L240.0,196.6 L242.0,194.7 L244.0,193.1 L246.0,191.7 L248.0,190.8 L250.0,190.2 L252.0,190.0 L254.0,190.2 L256.0,190.8 L258.0,191.7 L260.0,193.1 L262.0,194.7 L264.0,196.6 L266.0,198.7 L268.0,201.1 L270.0,203.5 L272.0,206.0" fill="none" stroke="#9b9ca8" stroke-width="1.5" opacity="0.6"/>
+<circle cx="152.0" cy="206.0" r="2.6" fill="#e3b25c"/>
+<circle cx="160.0" cy="196.6" r="2.6" fill="#e3b25c"/>
+<circle cx="168.0" cy="190.8" r="2.6" fill="#e3b25c"/>
+<circle cx="176.0" cy="190.8" r="2.6" fill="#e3b25c"/>
+<circle cx="184.0" cy="196.6" r="2.6" fill="#e3b25c"/>
+<circle cx="192.0" cy="206.0" r="2.6" fill="#e3b25c"/>
+<circle cx="200.0" cy="215.4" r="2.6" fill="#e3b25c"/>
+<circle cx="208.0" cy="221.2" r="2.6" fill="#e3b25c"/>
+<circle cx="216.0" cy="221.2" r="2.6" fill="#e3b25c"/>
+<circle cx="224.0" cy="215.4" r="2.6" fill="#e3b25c"/>
+<circle cx="232.0" cy="206.0" r="2.6" fill="#e3b25c"/>
+<circle cx="240.0" cy="196.6" r="2.6" fill="#e3b25c"/>
+<circle cx="248.0" cy="190.8" r="2.6" fill="#e3b25c"/>
+<circle cx="256.0" cy="190.8" r="2.6" fill="#e3b25c"/>
+<circle cx="264.0" cy="196.6" r="2.6" fill="#e3b25c"/>
+<circle cx="272.0" cy="206.0" r="2.6" fill="#e3b25c"/>
+<line x1="286" y1="206" x2="348" y2="206" stroke="#e3b25c" stroke-width="1.6" marker-end="url(#aS)"/>
+<text x="384" y="211" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#e3b25c" text-anchor="middle" font-weight="normal">直接用</text>
+<text x="280.0" y="272" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" fill="#e8e8ec" text-anchor="middle" font-weight="normal">实时采样，采到就用</text>
+<text x="280.0" y="296" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#9b9ca8" text-anchor="middle" font-weight="normal">处理的是原始信息</text>
+<rect x="445" y="96" width="300" height="230" rx="10" fill="#25262d" stroke="#3a3b44"/>
+<rect x="445" y="96" width="5" height="230" rx="2" fill="#a48be6"/>
+<text x="467" y="128" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="22" fill="#a48be6" text-anchor="start" font-weight="bold">Ne</text>
+<text x="507" y="127" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" fill="#9b9ca8" text-anchor="start" font-weight="normal">外倾直觉</text>
+<path d="M467.0,206.0 L469.0,202.7 L471.0,199.5 L473.0,196.6 L475.0,194.1 L477.0,192.1 L479.0,190.8 L481.0,190.1 L483.0,190.1 L485.0,190.8 L487.0,192.1 L489.0,194.1 L491.0,196.6 L493.0,199.5 L495.0,202.7 L497.0,206.0 L499.0,209.3 L501.0,212.5 L503.0,215.4 L505.0,217.9 L507.0,219.9 L509.0,221.2 L511.0,221.9 L513.0,221.9 L515.0,221.2 L517.0,219.9 L519.0,217.9 L521.0,215.4 L523.0,212.5 L525.0,209.3 L527.0,206.0 L529.0,202.7 L531.0,199.5 L533.0,196.6 L535.0,194.1 L537.0,192.1 L539.0,190.8 L541.0,190.1 L543.0,190.1 L545.0,190.8 L547.0,192.1 L549.0,194.1 L551.0,196.6 L553.0,199.5 L555.0,202.7 L557.0,206.0" fill="none" stroke="#9b9ca8" stroke-width="1.5" opacity="0.6"/>
+<circle cx="467.0" cy="206.0" r="3" fill="#a48be6"/>
+<circle cx="485.0" cy="194.0" r="3" fill="#a48be6"/>
+<circle cx="503.0" cy="218.0" r="3" fill="#a48be6"/>
+<circle cx="521.0" cy="218.0" r="3" fill="#a48be6"/>
+<circle cx="539.0" cy="194.0" r="3" fill="#a48be6"/>
+<circle cx="557.0" cy="206.0" r="3" fill="#a48be6"/>
+<path d="M467.0,206.0 L485.0,206.0 L485.0,194.0 L503.0,194.0 L503.0,218.0 L521.0,218.0 L521.0,218.0 L539.0,218.0 L539.0,194.0 L557.0,194.0 L557.0,206.0 L557.0,206.0" fill="none" stroke="#a48be6" stroke-width="1.4" opacity="0.8"/>
+<line x1="563" y1="206" x2="585" y2="206" stroke="#a48be6" stroke-width="1.6" marker-end="url(#aN)"/>
+<rect x="587" y="190" width="52" height="32" rx="6" fill="none" stroke="#a48be6" stroke-width="1.5"/>
+<text x="613.0" y="211.0" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#a48be6" text-anchor="middle" font-weight="normal">编码</text>
+<line x1="641" y1="206" x2="713" y2="166" stroke="#a48be6" stroke-width="1.6" marker-end="url(#aN)"/>
+<line x1="641" y1="206" x2="713" y2="192" stroke="#a48be6" stroke-width="1.6" marker-end="url(#aN)"/>
+<line x1="641" y1="206" x2="713" y2="220" stroke="#a48be6" stroke-width="1.6" marker-end="url(#aN)"/>
+<line x1="641" y1="206" x2="713" y2="246" stroke="#a48be6" stroke-width="1.6" marker-end="url(#aN)"/>
+<text x="595.0" y="272" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" fill="#e8e8ec" text-anchor="middle" font-weight="normal">编码以后往外发散</text>
+<text x="595.0" y="296" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12" fill="#9b9ca8" text-anchor="middle" font-weight="normal">连出很多条线，和别的东西搭上关系</text>
+<rect x="130" y="356" width="300" height="230" rx="10" fill="#25262d" stroke="#3a3b44"/>
+<rect x="130" y="356" width="5" height="230" rx="2" fill="#e3b25c"/>
+<text x="152" y="388" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="22" fill="#e3b25c" text-anchor="start" font-weight="bold">Si</text>
+<text x="192" y="387" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" fill="#9b9ca8" text-anchor="start" font-weight="normal">内倾实感</text>
+<path d="M152.0,466.0 L154.0,463.0 L156.0,460.1 L158.0,457.4 L160.0,455.0 L162.0,453.1 L164.0,451.5 L166.0,450.5 L168.0,450.0 L170.0,450.1 L172.0,450.8 L174.0,452.0 L176.0,453.7 L178.0,455.8 L180.0,458.3 L182.0,461.1 L184.0,464.0 L186.0,467.0 L188.0,470.0 L190.0,472.8 L192.0,475.4 L194.0,477.7 L196.0,479.5 L198.0,480.9 L200.0,481.7 L202.0,482.0 L204.0,481.7 L206.0,480.9 L208.0,479.5 L210.0,477.7 L212.0,475.4 L214.0,472.8 L216.0,470.0 L218.0,467.0 L220.0,464.0 L222.0,461.1 L224.0,458.3 L226.0,455.8 L228.0,453.7 L230.0,452.0 L232.0,450.8 L234.0,450.1 L236.0,450.0 L238.0,450.5 L240.0,451.5 L242.0,453.1 L244.0,455.0 L246.0,457.4 L248.0,460.1 L250.0,463.0 L252.0,466.0" fill="none" stroke="#9b9ca8" stroke-width="1.5" opacity="0.6"/>
+<circle cx="152.0" cy="466.0" r="2.6" fill="#e3b25c"/>
+<circle cx="160.0" cy="455.0" r="2.6" fill="#e3b25c"/>
+<circle cx="168.0" cy="450.0" r="2.6" fill="#e3b25c"/>
+<circle cx="176.0" cy="453.7" r="2.6" fill="#e3b25c"/>
+<circle cx="184.0" cy="464.0" r="2.6" fill="#e3b25c"/>
+<circle cx="192.0" cy="475.4" r="2.6" fill="#e3b25c"/>
+<circle cx="200.0" cy="481.7" r="2.6" fill="#e3b25c"/>
+<circle cx="208.0" cy="479.5" r="2.6" fill="#e3b25c"/>
+<circle cx="216.0" cy="470.0" r="2.6" fill="#e3b25c"/>
+<circle cx="224.0" cy="458.3" r="2.6" fill="#e3b25c"/>
+<circle cx="232.0" cy="450.8" r="2.6" fill="#e3b25c"/>
+<circle cx="240.0" cy="451.5" r="2.6" fill="#e3b25c"/>
+<circle cx="248.0" cy="460.1" r="2.6" fill="#e3b25c"/>
+<ellipse cx="324" cy="408" rx="24" ry="6" fill="none" stroke="#e3b25c" stroke-width="1.4"/>
+<path d="M300,408 L300,430 A24,6 0 0 0 348,430 L348,408" fill="none" stroke="#e3b25c" stroke-width="1.4"/>
+<text x="324" y="427" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="10" fill="#e3b25c" text-anchor="middle" font-weight="normal">数据库</text>
+<circle cx="324" cy="466" r="15" fill="none" stroke="#e3b25c" stroke-width="1.5"/>
+<text x="324" y="471" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="15" fill="#e3b25c" text-anchor="middle" font-weight="normal">Δ</text>
+<line x1="258" y1="466" x2="307" y2="466" stroke="#e3b25c" stroke-width="1.6" marker-end="url(#aS)"/>
+<line x1="324" y1="438" x2="324" y2="449" stroke="#e3b25c" stroke-width="1.6" marker-end="url(#aS)"/>
+<line x1="341" y1="466" x2="416" y2="466" stroke="#e3b25c" stroke-width="1.6" marker-end="url(#aS)"/>
+<text x="280.0" y="532" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" fill="#e8e8ec" text-anchor="middle" font-weight="normal">每次采样都和历史记录做差分</text>
+<text x="280.0" y="556" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#9b9ca8" text-anchor="middle" font-weight="normal">输出：预处理过的结果</text>
+<rect x="445" y="356" width="300" height="230" rx="10" fill="#25262d" stroke="#3a3b44"/>
+<rect x="445" y="356" width="5" height="230" rx="2" fill="#a48be6"/>
+<text x="467" y="388" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="22" fill="#a48be6" text-anchor="start" font-weight="bold">Ni</text>
+<text x="507" y="387" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" fill="#9b9ca8" text-anchor="start" font-weight="normal">内倾直觉</text>
+<path d="M467.0,466.0 L469.0,462.7 L471.0,459.5 L473.0,456.6 L475.0,454.1 L477.0,452.1 L479.0,450.8 L481.0,450.1 L483.0,450.1 L485.0,450.8 L487.0,452.1 L489.0,454.1 L491.0,456.6 L493.0,459.5 L495.0,462.7 L497.0,466.0 L499.0,469.3 L501.0,472.5 L503.0,475.4 L505.0,477.9 L507.0,479.9 L509.0,481.2 L511.0,481.9 L513.0,481.9 L515.0,481.2 L517.0,479.9 L519.0,477.9 L521.0,475.4 L523.0,472.5 L525.0,469.3 L527.0,466.0 L529.0,462.7 L531.0,459.5 L533.0,456.6 L535.0,454.1 L537.0,452.1 L539.0,450.8 L541.0,450.1 L543.0,450.1 L545.0,450.8 L547.0,452.1 L549.0,454.1 L551.0,456.6 L553.0,459.5 L555.0,462.7 L557.0,466.0" fill="none" stroke="#9b9ca8" stroke-width="1.5" opacity="0.6"/>
+<circle cx="467.0" cy="466.0" r="3" fill="#a48be6"/>
+<circle cx="485.0" cy="454.0" r="3" fill="#a48be6"/>
+<circle cx="503.0" cy="478.0" r="3" fill="#a48be6"/>
+<circle cx="521.0" cy="478.0" r="3" fill="#a48be6"/>
+<circle cx="539.0" cy="454.0" r="3" fill="#a48be6"/>
+<circle cx="557.0" cy="466.0" r="3" fill="#a48be6"/>
+<path d="M467.0,466.0 L485.0,466.0 L485.0,454.0 L503.0,454.0 L503.0,478.0 L521.0,478.0 L521.0,478.0 L539.0,478.0 L539.0,454.0 L557.0,454.0 L557.0,466.0 L557.0,466.0" fill="none" stroke="#a48be6" stroke-width="1.4" opacity="0.8"/>
+<line x1="561" y1="466" x2="575" y2="466" stroke="#a48be6" stroke-width="1.6" marker-end="url(#aN)"/>
+<rect x="577" y="450" width="46" height="32" rx="6" fill="none" stroke="#a48be6" stroke-width="1.5"/>
+<text x="600.0" y="471.0" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#a48be6" text-anchor="middle" font-weight="normal">编码</text>
+<line x1="623" y1="466" x2="635" y2="466" stroke="#a48be6" stroke-width="1.6" marker-end="url(#aN)"/>
+<rect x="637" y="450" width="46" height="32" rx="6" fill="none" stroke="#a48be6" stroke-width="1.5"/>
+<text x="660.0" y="471.0" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#a48be6" text-anchor="middle" font-weight="normal">模型</text>
+<line x1="683" y1="466" x2="731" y2="466" stroke="#a48be6" stroke-width="1.6" marker-end="url(#aN)"/>
+<circle cx="735" cy="466" r="0"/>
+<text x="595.0" y="532" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" fill="#e8e8ec" text-anchor="middle" font-weight="normal">编码以后送进内部模型</text>
+<text x="595.0" y="556" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#9b9ca8" text-anchor="middle" font-weight="normal">最后只输出一个预测</text>
+<text x="380.0" y="616" font-family="PingFang SC, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" fill="#9b9ca8" text-anchor="middle" font-weight="normal">同一列，采样方式相同；同一行，用的方向相同。</text>
+</svg>
