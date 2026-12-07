@@ -126,6 +126,11 @@ export function Comments({ slug }: { slug: string }) {
   );
 }
 
+// 文章以外的页面（比如自我介绍）用的评论区：一块留言板，不分章，也没有 AI 区
+export function PageComments({ path }: { path: string }) {
+  return <WalineBox path={path} />;
+}
+
 function WalineBox({ path }: { path: string }) {
   const el = useRef<HTMLDivElement>(null);
 

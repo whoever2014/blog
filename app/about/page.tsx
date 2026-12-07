@@ -6,6 +6,7 @@ import type { Topology, GeometryCollection } from "topojson-specification";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import { TravelMap, type MapPlace } from "@/components/travel-map";
 import { PLACES } from "@/lib/places";
+import { PageComments } from "@/components/interactions";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = { title: "自我介绍" };
@@ -114,6 +115,10 @@ export default function AboutPage() {
       {/* 地图比正文宽，大屏上铺开 */}
       <section className="mx-auto max-w-6xl px-2">
         <TravelMap rows={getRows()} places={getMapPlaces()} />
+      </section>
+
+      <section className="mx-auto mt-16 max-w-2xl border-t border-border px-6 pt-8">
+        <PageComments path="/about/" />
       </section>
     </div>
   );
