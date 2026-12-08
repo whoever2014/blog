@@ -39,7 +39,14 @@ export function PageViews({ slug }: { slug: string }) {
   );
 }
 
-export function Reactions({ slug }: { slug: string }) {
+// kinds 不填就是文章页那三个；自我介绍这类页面只留"喜欢"
+export function Reactions({
+  slug,
+  kinds = Object.keys(KIND_LABEL) as Kind[],
+}: {
+  slug: string;
+  kinds?: Kind[];
+}) {
   const [counts, setCounts] = useState<Counts | null>(null);
   const [done, setDone] = useState<Partial<Record<Kind, boolean>>>({});
 
@@ -65,7 +72,7 @@ export function Reactions({ slug }: { slug: string }) {
 
   return (
     <div className="flex flex-wrap gap-3">
-      {(Object.keys(KIND_LABEL) as Kind[]).map((kind) => (
+      {kinds.map((kind) => (
         <button
           key={kind}
           type="button"

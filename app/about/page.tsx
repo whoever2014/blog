@@ -6,7 +6,7 @@ import type { Topology, GeometryCollection } from "topojson-specification";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import { TravelMap, type MapPlace } from "@/components/travel-map";
 import { PLACES } from "@/lib/places";
-import { PageComments } from "@/components/interactions";
+import { PageComments, Reactions } from "@/components/interactions";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = { title: "自我介绍" };
@@ -118,6 +118,11 @@ export default function AboutPage() {
       </section>
 
       <section className="mx-auto mt-16 max-w-2xl border-t border-border px-6 pt-8">
+        {/* 这页没有催更和"一般"，只留一个"喜欢" */}
+        <Reactions slug="about" kinds={["like"]} />
+      </section>
+
+      <section className="mx-auto mt-10 max-w-2xl px-6">
         <PageComments path="/about/" />
       </section>
     </div>
