@@ -87,7 +87,8 @@ export default async function PostPage({ params }: PostPageProps) {
           prose-blockquote:text-muted-foreground
           prose-code:rounded prose-code:bg-muted prose-code:px-1.5 prose-code:py-0.5
           prose-code:before:content-none prose-code:after:content-none
-          prose-pre:bg-muted prose-pre:border prose-pre:border-[color:var(--border)]"
+          prose-pre:bg-muted prose-pre:border prose-pre:border-[color:var(--border)]
+          [&_pre_code]:p-0 [&_pre_code]:bg-transparent"
       >
         <ChapterPager>
           <MDXRemote
